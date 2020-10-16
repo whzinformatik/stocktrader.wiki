@@ -6,5 +6,5 @@
 |-----------------|------------|
 | Rest/Controller | Resource   |
 | Command         | Actor      |
-| Projection      | QueryActor |
+| Projection      | ProjectionActor |
 | DTO             | Data       |
