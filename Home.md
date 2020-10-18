@@ -5,6 +5,6 @@
 | Spring Boot     | VLINGO     |
 |-----------------|------------|
 | Rest/Controller | Resource   |
-| Command         | Actor      |
+| Aggregate | Actor      |
 | Projection      | ProjectionActor |
 | DTO             | Data       |
